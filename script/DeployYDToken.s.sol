@@ -9,7 +9,7 @@ import { YDToken } from "../src/YDToken.sol";
 contract DeployYDToken is Script {
   function run() public {
     uint256 pk = vm.envUint("PRIVATE_KEY");
-    
+
     vm.startBroadcast(pk);
     YDToken token = new YDToken();
     vm.stopBroadcast();
