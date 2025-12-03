@@ -31,15 +31,6 @@ Block: 1
 Paid: 0.001209925001209925 ETH (1209925 gas * 1.000000001 gwei)
 
 ✅ Sequence #1 on anvil-hardhat | Total Paid: 0.001209925001209925 ETH (1209925 gas * avg 1.000000001 gwei)
-                                                                                                                        
-
-==========================
-
-ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
-
-Transactions saved to: /Users/heweicheng/Desktop/study/web3-foundry-solidity/broadcast/DeployYDToken.s.sol/31337/run-latest.json
-
-Sensitive values saved to: /Users/heweicheng/Desktop/study/web3-foundry-solidity/cache/DeployYDToken.s.sol/31337/run-latest.json
 
 # YDFaucet 部署
 Script ran successfully.
@@ -89,15 +80,6 @@ Block: 2
 Paid: 0.00044802267222303 ETH (506193 gas * 0.88508271 gwei)
 
 ✅ Sequence #1 on anvil-hardhat | Total Paid: 0.000488580682237416 ETH (558312 gas * avg 0.831631802 gwei)
-                                                                                                                        
-
-==========================
-
-ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
-
-Transactions saved to: /Users/heweicheng/Desktop/study/web3-foundry-solidity/broadcast/DeployYDFaucet.s.sol/31337/run-latest.json
-
-Sensitive values saved to: /Users/heweicheng/Desktop/study/web3-foundry-solidity/cache/DeployYDFaucet.s.sol/31337/run-latest.json
 
 # YDEthSwap
 Script ran successfully.
@@ -141,13 +123,6 @@ Paid: 0.000872324943672744 ETH (1280484 gas * 0.681246266 gwei)
 ✅ Sequence #1 on anvil-hardhat | Total Paid: 0.000872324943672744 ETH (1280484 gas * avg 0.681246266 gwei)
                                                                                                                         
 
-==========================
-
-ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
-
-Transactions saved to: /Users/heweicheng/Desktop/study/web3-foundry-solidity/broadcast/DeployYDEthSwap.s.sol/31337/run-latest.json
-
-Sensitive values saved to: /Users/heweicheng/Desktop/study/web3-foundry-solidity/cache/DeployYDEthSwap.s.sol/31337/run-latest.json
 
 # CourseManager
 
@@ -180,11 +155,3 @@ Paid: 0.001385996633967398 ETH (2297131 gas * 0.603359858 gwei)
 
 ✅ Sequence #1 on anvil-hardhat | Total Paid: 0.001385996633967398 ETH (2297131 gas * avg 0.603359858 gwei)
                                                                                               
-
-==========================
-
-ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
-
-Transactions saved to: /Users/heweicheng/Desktop/study/web3-foundry-solidity/broadcast/DeployCourseManager.s.sol/31337/run-latest.json
-
-Sensitive values saved to: /Users/heweicheng/Desktop/study/web3-foundry-solidity/cache/DeployCourseManager.s.sol/31337/run-latest.json
